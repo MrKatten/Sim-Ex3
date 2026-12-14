@@ -1,0 +1,126 @@
+{
+  "name": "Controls",
+  "maps": [
+    {
+      "name": "Plane",
+      "id": "58859af1-2d29-42f7-a162-763fb236c3c1",
+      "actions": [
+        {
+          "name": "Pitch",
+          "id": "9616e1b7-9560-4931-83eb-a22e43340012",
+          "type": "Value",
+          "expectedControlType": "Axis",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Roll",
+          "id": "fc55f833-0b83-4dd8-9723-3dd0fb4a8390",
+          "type": "Value",
+          "expectedControlType": "Axis",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Yaw",
+          "id": "33f6e425-5a1a-4300-957e-0e88558d745e",
+          "type": "Value",
+          "expectedControlType": "Axis",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Throttle",
+          "id": "c5ddbf03-9b79-47e0-baee-04d84bb45bc1",
+          "type": "Value",
+          "expectedControlType": "Axis",
+          "initialStateCheck": true
+        }
+      ],
+      "bindings": [
+        {
+          "name": "1D Axis",
+          "id": "ac1d176d-b513-41af-b702-74ba1fb48d2f",
+          "path": "1DAxis",
+          "action": "Pitch",
+          "isComposite": true
+        },
+        {
+          "name": "negative",
+          "id": "8a164e50-5090-484a-8e19-9afa00365754",
+          "path": "<Keyboard>/w",
+          "action": "Pitch",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "positive",
+          "id": "c4fe2a24-4f93-4b1f-a998-2a8ef494aa12",
+          "path": "<Keyboard>/s",
+          "action": "Pitch",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "1D Axis",
+          "id": "252963fb-3c1e-4191-87a6-6170abd4c2f8",
+          "path": "1DAxis",
+          "action": "Roll",
+          "isComposite": true
+        },
+        {
+          "name": "negative",
+          "id": "2e2cb680-f9e1-45f4-8467-d14a45ed2b1c",
+          "path": "<Keyboard>/a",
+          "action": "Roll",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "positive",
+          "id": "20a3d428-004c-4931-8d47-41a90923218e",
+          "path": "<Keyboard>/d",
+          "action": "Roll",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "1D Axis",
+          "id": "4170d975-91d5-4339-b1cc-999e35522085",
+          "path": "1DAxis",
+          "action": "Yaw",
+          "isComposite": true
+        },
+        {
+          "name": "negative",
+          "id": "a6dbe0fc-7fb3-44e5-a7f4-545f2aa9233e",
+          "path": "<Keyboard>/q",
+          "action": "Yaw",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "positive",
+          "id": "554be1ab-a4b1-4e3b-8e9b-201645262c59",
+          "path": "<Keyboard>/e",
+          "action": "Yaw",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "1D Axis",
+          "id": "1d85bc87-3308-4bda-a9a3-14ac4bb84c53",
+          "path": "1DAxis",
+          "action": "Throttle",
+          "isComposite": true
+        },
+        {
+          "name": "negative",
+          "id": "d2450c98-5f45-4adf-8c9b-ce73c66f5bac",
+          "path": "<Keyboard>/leftCtrl",
+          "action": "Throttle",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "positive",
+          "id": "017f5dc8-24e7-4749-93f0-6fb86cf92b1a",
+          "path": "<Keyboard>/leftShift",
+          "action": "Throttle",
+          "isPartOfComposite": true
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}
